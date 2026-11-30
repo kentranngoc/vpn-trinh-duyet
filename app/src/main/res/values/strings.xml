@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Aloha Booster</string>
+    <string name="vpn_channel_name">Aloha Booster VPN</string>
+    <string name="vpn_notification_title">Aloha Booster đang bảo vệ DNS</string>
+</resources>
