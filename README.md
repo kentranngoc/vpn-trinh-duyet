@@ -27,3 +27,8 @@ Nút **MỞ ALOHA + KẾT NỐI** sẽ xin quyền VPN nếu cần, bật tunnel
 ### Android 15 / Galaxy S25 Ultra
 
 Cấu hình `compileSdk/targetSdk 35`, minSdk 26. Không cần root, không cần môi trường ảo. Khi Android hiển thị hộp thoại VPN, hãy chấp nhận. Nếu Aloha dùng DoH riêng hoặc hard-coded IP, DNS VPN không thể điều khiển kết nối đó.
+
+
+### v4 tối ưu tốc độ
+
+DNS trong VPN ưu tiên UDP qua socket đã protect (độ trễ thấp), cache phản hồi 60 giây theo truy vấn, chỉ dùng DNS-over-TLS khi UDP thất bại. DoT có timeout ngắn hơn để không làm mỗi trang chờ hàng giây.
